@@ -1,6 +1,7 @@
 html
 {
     scroll-padding-top: 7em;
+    scroll-behavior:smooth;
 }
 
 
