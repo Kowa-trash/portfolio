@@ -62,10 +62,13 @@ h2
    text-shadow: 0 0 10px #F222FF;
 }
 
-h3 {
+h3, h4 {
     font-family: 'SixtyFour';
-    text-align: center;
     color: #fce3ff;
+}
+
+h3{
+    text-align: center;
 }
 
 .logo
@@ -264,5 +267,28 @@ footer
     font-size: 1.5em;
     text-align: center;
     padding: 2em;
+}
+
+.project-card
+{
+    display:flex;
+    flex-direction: column;
+    row-gap: 1em;
+}
+
+.description-photo
+{
+    display: flex;
+    flex-direction: column;
+    color:#c0c7c8;
+    row-gap: 1em;
+    p{
+        margin:0;
+    }
+    h4
+    {
+        margin:0;
+    }
+    padding: 1em 0.5em 1em 0.5em;
 }
 
